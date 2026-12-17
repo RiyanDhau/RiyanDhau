@@ -1,8 +1,8 @@
  <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1500&color=22D3EE&center=true&vCenter=true&width=500&lines=hey%2C+I'm+Riyan+%F0%9F%91%8B;just+building+things...;figuring+things+out." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1500&color=22D3EE&center=true&vCenter=true&width=500&lines=namaste%2C+I'm+Riyan+%F0%9F%91%8B;just+building+things...;figuring+things+out." />
 
-*computer engineering student · nepal*
+*computer engineering student *
 
 [github](https://github.com/RiyanDhau) · [linkedin](https://www.linkedin.com/in/riyan-dhaubhadel-6a187b407/) · [instagram](https://www.instagram.com/riyandhbdl._.07/)
 
@@ -14,9 +14,8 @@
 
 - 💻 into coding, cybersecurity & tech
 - 🐧 linux enthusiast
-- 🔐 currently exploring information security
 - 🎮 games, music and random side projects
-- 🌱 learning something new every day
+- 🌱 learning something new every day ig
 
 ### stuff i use
 
@@ -29,8 +28,8 @@
 
 ### things i've built
 
-- [SteganShield](https://github.com/RiyanDhau/SteganShield) — hiding secrets in plain sight.
-- [Human Anatomy 3D](YOUR_ANATOMY_REPO_URL) — exploring the human body in 3D.
+- [SteganShield](https://github.com/RiyanDhau/securedoc) — hiding secrets in plain sight.
+- [Human Anatomy 3D](https://github.com/RiyanDhau/HumanAnatomy3D) — exploring the human body in 3D.
 - [more stuff](https://github.com/RiyanDhau?tab=repositories)
 
 ### github activity
@@ -55,6 +54,6 @@
 
 <div align="center">
 
-<sub>just another human trying to figure things out.</sub>
+<sub>out bhai</sub>
 
 </div>

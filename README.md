@@ -5,8 +5,8 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Exploring+Cybersecurity+%26+Linux;Building+Things+That+Matter;Learning.+Building.+Improving.)](https://git.io/typing-svg)
 
 [![GitHub](https://img.shields.io/badge/GitHub-0B1324?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/RiyanDhau)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1324?style=for-the-badge&logo=linkedin&logoColor=22D3EE)](YOUR_LINKEDIN_URL)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0B1324?style=for-the-badge&logo=firefox&logoColor=22D3EE)](YOUR_PORTFOLIO_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1324?style=for-the-badge&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/riyan-dhaubhadel-6a187b407/)
+[![Instagram](https://img.shields.io/badge/Instagram-0B1324?style=for-the-badge&logo=instagram&logoColor=22D3EE)](https://www.instagram.com/riyandhbdl._.07/)
 
 </div>
 
@@ -40,13 +40,11 @@ Hey! I'm **Riyan**, a Computer Engineering undergraduate interested in understan
 
 ## `featured_projects`
 
-A few things I'm working on:
-
 | Project | Description |
 |:--|:--|
 | [SteganShield](https://github.com/RiyanDhau/SteganShield) | Image steganography and password security application. |
 | [Human Anatomy 3D](YOUR_ANATOMY_REPO_URL) | Interactive 3D human anatomy visualization. |
-| [Explore my repositories](https://github.com/RiyanDhau?tab=repositories) | More experiments, projects and code. |
+| [More Projects](https://github.com/RiyanDhau?tab=repositories) | Explore my other experiments and projects. |
 
 ## `github_stats`
 
@@ -62,9 +60,21 @@ A few things I'm working on:
 
 ---
 
+## `// beyond_the_code`
+
 <div align="center">
 
-### `// keep building`
+<img src="https://media.giphy.com/media/4UJyRK2TXNhgk/giphy.gif" width="300" alt="Batman animation" />
+
+*"It's not who I am underneath, but what I do that defines me."*
+
+</div>
+
+---
+
+<div align="center">
+
+### `keep_building. keep_learning.`
 
 *Curiosity drives innovation. Consistency builds mastery.*
 

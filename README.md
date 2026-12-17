@@ -4,46 +4,21 @@
 
 *computer engineering student *
 
-[github](https://github.com/RiyanDhau) · [linkedin](https://www.linkedin.com/in/riyan-dhaubhadel-6a187b407/) · [instagram](https://www.instagram.com/riyandhbdl._.07/)
-
 </div>
-
----
-
-### a little about me
-
-- 💻 into coding, cybersecurity & tech
-- 🐧 linux enthusiast
-- 🎮 games, music and random side projects
-- 🌱 learning something new every day ig
-
-### stuff i use
-
-![C](https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=22D3EE)
-![C++](https://img.shields.io/badge/C++-161B22?style=flat-square&logo=cplusplus&logoColor=22D3EE)
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=22D3EE)
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=22D3EE)
-![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=22D3EE)
-![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=22D3EE)
-
-### things i've built
-
-- [SteganShield](https://github.com/RiyanDhau/securedoc) — hiding secrets in plain sight.
-- [Human Anatomy 3D](https://github.com/RiyanDhau/HumanAnatomy3D) — exploring the human body in 3D.
-- [more stuff](https://github.com/RiyanDhau?tab=repositories)
-
-### github activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=RiyanDhau&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9" height="150"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RiyanDhau&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" height="150"/>
+<a href="https://github.com/RiyanDhau">
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/riyan-dhaubhadel-6a187b407/">
+  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+</a>
+<a href="https://www.instagram.com/riyandhbdl._.07/">
+  <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F" />
+</a>
 
 </div>
-
----
-
 <div align="center">
 
 <img src="https://media.giphy.com/media/4UJyRK2TXNhgk/giphy.gif" width="280" alt="Batman"/>
